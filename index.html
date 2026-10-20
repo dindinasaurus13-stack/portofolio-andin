@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Website portofolio pribadi dan kumpulan proyek kreatif.">
+
+    <title>My Portfolio | Andini Ayu Dyah Puspita Sari</title>
+
+    <!-- CSS akan dibuat pada tahap berikutnya -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Ikon -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="#home" class="logo">Porto<span>folio.</span></a>
+
+        <i class="bx bx-menu" id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Halo, semuanya!</h3>
+            <h1>I'm Andini Ayu Dyah Puspita Sari</h1>
+            <h3>Seorang <span class="multiple-text">Pelajar</span></h3>
+
+            <p>
+                Selamat datang di website portofolio saya.
+                Di sini kamu bisa melihat profil, keterampilan,
+                dan berbagai proyek yang telah saya buat.
+            </p>
+
+            <div class="social-media">
+                <a href="https://www.instagram.com/dindina.saurusss/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <i class="bx bxl-instagram"></i>
+                </a>
+
+                <a href="https://wa.me/6285730702818" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                    <i class="bx bxl-whatsapp"></i>
+                </a>
+            </div>
+
+            <a href="#about" class="btn">Jelajahi Profil</a>
+        </div>
+
+        <div class="home-img">
+            <img src="photo.jpg" alt="Foto profil Dindina">
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="photo.jpg" alt="Foto Dindina">
+        </div>
+
+        <div class="about-content">
+            <h2 class="heading">Tentang <span>Saya</span></h2>
+            <h3>Pelajar dan Kreator Pemula</h3>
+
+            <p>
+                pelajar yang sedang giat mendalami dunia pengembang web dan desain. Aku sangat tertarik untuk belajar membuat tampilan situs yang indah, rapi, dan bermanfaat bagi banyak orang. Selain itu, aku juga punya keinginan besar untuk bisa membuat aplikasi dan game yang keren serta bermanfaat. Setiap hari aku berusaha belajar hal baru — mulai dari menyusun kode hingga merancang desain yang menarik — dan aku selalu berlatih dengan tekun di sekolah untuk mengasah kemampuanku lebih baik lagi. Aku percaya bahwa kemampuan tidak datang dengan mudah, melainkan harus dibangun dengan ketekunan dan semangat yang pantang menyerah. Ke depannya, aku berharap bisa terus berkembang, semakin mahir, dan menjadi pengembang yang mampu menciptakan karya yang membanggakan serta berguna bagi orang lain. 🚀.
+            </p>
+
+            <button
+                type="button"
+                class="btn read-more"
+                data-title="Tentang Saya"
+                data-detail="Saya adalah pelajar yang terus belajar dan mengembangkan keterampilan di bidang teknologi. Saya tertarik pada komputer, pengolahan data, desain, dan pemrograman. Melalui setiap proyek, saya ingin mendapatkan pengalaman baru, melatih kreativitas, dan meningkatkan kemampuan saya.">
+                Baca Selengkapnya
+            </button>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+        <h2 class="heading">Keahlian <span>Saya</span></h2>
+
+        <div class="services-container">
+
+            <div class="services-box">
+                <i class="bx bx-code-alt"></i>
+                <h3> Menanam Kangkung</h3>
+                <p>
+                    Menanam kangkung menggunakan tempat sampah bekas sebagai wadah tanam untuk mengurangi sampah dan menjaga lingkungan.
+                </p>
+
+                <button
+                    type="button"
+                    class="btn read-more"
+                    data-title="Membuat Tabel Excel"
+                    data-detail="
+                  Proyek ini memanfaatkan tempat sampah bekas sebagai wadah menanam kangkung. Kegiatannya meliputi menyiapkan wadah, memasukkan media tanam, menanam benih, serta menyiram dan merawat tanaman secara rutin.">
+                    Baca Selengkapnya
+                </button>
+            </div>
+
+            <div class="services-box">
+                <i class="bx bx-spreadsheet"></i>
+                <h3>Microsoft Excel</h3>
+                <p>
+                    Membuat tabel, menghitung data, dan menggunakan
+                    rumus dasar untuk pengolahan data.
+                </p>
+
+                <button
+                    type="button"
+                    class="btn read-more"
+                    data-title="Microsoft Excel"
+                    data-detail="Saya mempelajari pembuatan tabel, penggunaan rumus SUM dan AVERAGE, perhitungan total harga, serta pengolahan data sederhana menggunakan Microsoft Excel.">
+                    Baca Selengkapnya
+                </button>
+            </div>
+
+            <div class="services-box">
+                <i class="bx bx-palette"></i>
+                <h3>Membuat Kalkulator Sederhana</h3>
+                <p>
+                    Membuat kalkulator sederhana menggunakan Python di Google Colab untuk melakukan perhitungan matematika dasar.
+                </p>
+
+                <button
+                    type="button"
+                    class="btn read-more"
+                    data-title="Kreativitas"
+                    data-detail="Proyek ini menggunakan Python di Google Colab untuk membuat kalkulator yang dapat melakukan penjumlahan, pengurangan, perkalian, dan pembagian. Melalui proyek ini, saya belajar tentang variabel, input, dan logika pemrograman dasar.">
+                    Baca Selengkapnya
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="portfolio" id="portfolio">
+        <h2 class="heading">Proyek <span>Saya</span></h2>
+
+        <div class="portfolio-container">
+
+            <div class="portfolio-box">
+                <img src="foto program data.jpg" alt="Proyek pengolahan data Excel">
+
+                <div class="portfolio-layer">
+                    <h4>Pengolahan Data</h4>
+                    <p>Proyek tabel dan perhitungan menggunakan Excel.</p>
+
+                    <button
+                        type="button"
+                        class="project-link"
+                        data-title="Pengolahan Data Excel"
+                        data-detail="Proyek ini menggunakan Microsoft Excel untuk mengelola data barang, menghitung total harga, mencari rata-rata, serta menentukan nilai tertinggi dan terendah.">
+                        <i class="bx bx-link-external"></i>
+                        <span class="sr-only">Lihat detail proyek</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <img src="foto kangkung.jpg" alt="Proyek menanam kangkung">
+
+                <div class="portfolio-layer">
+                    <h4>Menanam Kangkung</h4>
+                    <p>Proyek pembelajaran tentang tanaman.</p>
+
+                    <button
+                        type="button"
+                        class="project-link"
+                        data-title="Proyek Menanam Kangkung"
+                        data-detail="Proyek ini merupakan kegiatan pembelajaran tentang menanam dan merawat kangkung. Kegiatan ini membantu memahami proses pertumbuhan tanaman serta pentingnya perawatan yang tepat.">
+                        <i class="bx bx-link-external"></i>
+                        <span class="sr-only">Lihat detail proyek</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <img src="program kalkulator.jpg" alt="Proyek kalkulator sederhana">
+
+                <div class="portfolio-layer">
+                    <h4>Kalkulator</h4>
+                    <p>Proyek program perhitungan sederhana.</p>
+
+                    <button
+                        type="button"
+                        class="project-link"
+                        data-title="Kalkulator Sederhana"
+                        data-detail="Proyek kalkulator sederhana dibuat untuk mempelajari logika pemrograman dan operasi aritmatika, seperti penjumlahan, pengurangan, perkalian, dan pembagian.">
+                        <i class="bx bx-link-external"></i>
+                        <span class="sr-only">Lihat detail proyek</span>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Hubungi <span>Saya!</span></h2>
+
+        <form id="contactForm">
+            <div class="input-box">
+                <input
+                    type="text"
+                    name="name"
+                    placeholder="Nama lengkap"
+                    aria-label="Nama lengkap"
+                    required>
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Alamat email"
+                    aria-label="Alamat email"
+                    required>
+            </div>
+
+            <div class="input-box">
+                <input
+                    type="tel"
+                    name="phone"
+                    placeholder="Nomor telepon"
+                    aria-label="Nomor telepon">
+
+                <input
+                    type="text"
+                    name="subject"
+                    placeholder="Subjek pesan"
+                    aria-label="Subjek pesan"
+                    required>
+            </div>
+
+            <textarea
+                name="message"
+                rows="8"
+                placeholder="Tulis pesan kamu..."
+                aria-label="Isi pesan"
+                required></textarea>
+
+            <button type="submit" class="btn">Kirim Pesan</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2026 Dindina | Semua Hak Dilindungi.</p>
+        </div>
+
+        <div class="footer-iconTop">
+            <a href="#home" aria-label="Kembali ke atas">
+                <i class="bx bx-up-arrow-alt"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- POP-UP BACA SELENGKAPNYA -->
+    <div
+        class="modal"
+        id="readMoreModal"
+        aria-hidden="true"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle">
+
+        <div class="modal-content">
+            <button
+                type="button"
+                class="modal-close"
+                id="modalClose"
+                aria-label="Tutup pop-up">
+                &times;
+            </button>
+
+            <i class="bx bx-info-circle modal-icon"></i>
+
+            <h2 id="modalTitle">Judul Informasi</h2>
+
+            <div class="modal-line"></div>
+
+            <p id="modalText">
+                Informasi selengkapnya akan ditampilkan di sini.
+            </p>
+
+            <button type="button" class="btn modal-ok" id="modalOk">
+                Mengerti
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript akan dibuat pada tahap berikutnya -->
+    <script src="script.js"></script>
+
+</body>
+</html>
